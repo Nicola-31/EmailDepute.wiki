@@ -1,6 +1,6 @@
 ![](https://github.com/Nicola-31/EmailDepute/blob/master/Assemblee_nationale_francaise_100X100.png)
 
-# Environnement nécessaire pour exécuter le programme
+# 1. Environnement nécessaire pour exécuter le programme
 
 Python2.7 doit être installé sur votre machine pour que le programme fonctionne.
 
@@ -15,7 +15,7 @@ Double cliquer sur ce fichier (`Windows x86-64 MSI installer`) pour installer Py
 
 Si vous avez déjà une autre version de python installée, vous pouvez aussi utiliser virtualenv.
 
-# Téléchargement de l'application
+# 2. Téléchargement de l'application
 
 Pour télécharger l'application, 
 * soit vous utilisez Git pour cloner le repository, 
@@ -24,11 +24,38 @@ Pour télécharger l'application,
 
 Il ne vous reste plus qu'à lancer le script `EmailDepute.py`:
 
+![](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide10.png)
 
+# 3. Utilisation de l'application
 
-# Utilisation de l'application
+![aqzert](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.0.png)
 
+Vous pouvez sélectionner toutes les adresses email de tous les députés si vous cliquer directement sur le bouton "Appliquer la sélection", ou vous pouvez sélectionner :
+* un parti, 
+* et/ou une région,
+* et/ou un département.
 
+## 3.1 exemple 1
+
+![](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.1.png)
+
+## 3.2 exemple 2
+
+![](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.2.png)
+
+## 3.3 Résultats
+
+![](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.3.png)
+
+Le résultat de la sélection se trouve dans la zone "Adresses Email". Il suffit de sélectionner les adresses avec le pointeur de la souris, puis de faire CTRL-c pour copier les adresses dans le presse papier, puis de les coller par CTRL-v là où on le désire (dans votre client de messagerie par exemple).
+
+## 3.4 Mise à jour des données depuis Internet
+
+![](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.4.png)
+
+En cliquant sur le bouton "Recharger les données depuis internet", vous pouvez récupérer les données depuis le site de l'Assemblée Nationale Française: https://data.assemblee-nationale.fr/static/openData
+
+ 
 
 
 
