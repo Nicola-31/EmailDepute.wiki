@@ -55,6 +55,9 @@ Le résultat de la sélection se trouve dans la zone "Adresses Email". Il suffit
 
 En cliquant sur le bouton "Recharger les données depuis internet", vous pouvez récupérer les données depuis le site de l'Assemblée Nationale Française: https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice
 
+# Debug
+
+Un fichier de trace est fourni pour le debug "trace.log".
  
 
 
