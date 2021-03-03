@@ -53,7 +53,7 @@ Le résultat de la sélection se trouve dans la zone "Adresses Email". Il suffit
 
 ![](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.4.png)
 
-En cliquant sur le bouton "Recharger les données depuis internet", vous pouvez récupérer les données depuis le site de l'Assemblée Nationale Française: https://data.assemblee-nationale.fr/static/openData
+En cliquant sur le bouton "Recharger les données depuis internet", vous pouvez récupérer les données depuis le site de l'Assemblée Nationale Française: https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice
 
  
 
