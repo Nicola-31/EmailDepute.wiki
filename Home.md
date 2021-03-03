@@ -1,3 +1,5 @@
+![](https://github.com/Nicola-31/EmailDepute/blob/master/Assemblee_nationale_francaise_100X100.png)
+
 # Environnement nécessaire pour exécuter le programme
 
 Python2.7 doit être installé sur votre machine pour que le programme fonctionne.
