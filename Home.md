@@ -15,9 +15,14 @@ Si vous avez déjà une autre version de python installée, vous pouvez aussi ut
 
 # Téléchargement de l'application
 
-Pour télécharger l'application, soit vous utilisez Git pour cloner le repository, soit vous télécharger le zip associé. Il ne vous reste plus qu'à taper la commande:
+Pour télécharger l'application, 
+* soit vous utilisez Git pour cloner le repository, 
+* soit vous télécharger le zip associé. 
+* soit vous utilisez github desktop
 
-`python EmailDepute.py`
+Il ne vous reste plus qu'à lancer le script `EmailDepute.py`:
+
+
 
 # Utilisation de l'application
 
