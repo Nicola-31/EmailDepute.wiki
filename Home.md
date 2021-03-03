@@ -35,11 +35,11 @@ Vous pouvez sélectionner toutes les adresses email de tous les députés si vou
 * et/ou une région,
 * et/ou un département.
 
-## 3.1 exemple 1
+## 3.1 Exemple 1
 
 ![](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.1.png)
 
-## 3.2 exemple 2
+## 3.2 Exemple 2
 
 ![](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.2.png)
 
