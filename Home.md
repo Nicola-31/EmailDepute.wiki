@@ -30,6 +30,12 @@ Il ne vous reste plus qu'à lancer le script `EmailDepute.py`:
 
 ![aqzert](https://github.com/Nicola-31/EmailDepute/blob/master/Aide/Aide11.0.png)
 
+***
+
+_Le bouton "Appliquer la selection" a été supprimé, car inutile: dès qu'une sélection est faite, le résultat s'affiche..._
+
+***
+
 Vous pouvez sélectionner toutes les adresses email de tous les députés si vous cliquer directement sur le bouton "Appliquer la sélection", ou vous pouvez sélectionner :
 * un parti, 
 * et/ou une région,
