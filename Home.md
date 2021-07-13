@@ -27,7 +27,7 @@ Il ne vous reste plus qu'à lancer le script `EmailDepute.py`:
 
 ***
 
-_Le bouton "Appliquer la selection" a été supprimé, car inutile: dès qu'une sélection est faite, le résultat s'affiche..._
+_Le bouton "Appliquer la selection" a été supprimé, car inutile: dès qu'une sélection est faite **(double-clic)**, le résultat s'affiche..._
 
 ***
 
