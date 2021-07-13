@@ -2,10 +2,13 @@
 
 # 1. Environnement nécessaire pour exécuter le programme
 
-- Python2.7 doit être installé sur votre machine pour que le programme fonctionne.
-- Git
+Les programmes suivants doivent être installés sur votre machine :
+1. Python2.7,
+2. Git
 
-Si vous avez déjà une autre version de python installée, vous pouvez aussi utiliser virtualenv.
+Si vous avez déjà une autre version de python installée, vous pouvez aussi utiliser "virtualenv" pour installer python 2.7.
+
+Voir README.rst pour les instructions détaillées d'installation
 
 # 2. Téléchargement de l'application
 
